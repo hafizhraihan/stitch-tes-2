@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STUDIO_ARC | SHAPING VISUAL IDENTITIES</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        .animate-infinite-scroll {
+            display: flex;
+            width: max-content;
+            animation: scroll 30s linear infinite;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#767676",
+                    "inverse-surface": "#2f3131",
+                    "outline": "#747878",
+                    "error": "#ba1a1a",
+                    "secondary": "#5e5e5e",
+                    "on-secondary-fixed-variant": "#474747",
+                    "surface": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "background": "#f9f9f9",
+                    "secondary-fixed": "#e2e2e2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#ffffff",
+                    "secondary-container": "#e2e2e2",
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface-variant": "#444748",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "tertiary": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "on-secondary-container": "#646464",
+                    "surface-container": "#eeeeee",
+                    "primary-fixed": "#e2e2e2",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-primary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#e3e2e2",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-container": "#747676",
+                    "inverse-on-surface": "#f1f1f1",
+                    "outline-variant": "#c4c7c8",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-variant": "#e2e2e2",
+                    "inverse-primary": "#c6c6c7",
+                    "on-primary-fixed": "#1a1c1c",
+                    "on-primary": "#ffffff",
+                    "primary": "#5d5f5f",
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "surface-tint": "#5d5f5f",
+                    "surface-container-high": "#e8e8e8",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "32px",
+                    "gutter": "32px",
+                    "stack-lg": "80px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "margin-mobile": "24px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopNavBar -->
+<nav class="w-full h-20 bg-surface border-b border-on-background flex justify-between items-center max-w-container-max mx-auto px-margin-desktop">
+<div class="font-headline-md text-headline-md font-bold text-on-background">STUDIO_ARC</div>
+<div class="hidden md:flex gap-gutter">
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="index.html">HOME</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-primary transition-colors" href="portfolio.html">PORTFOLIO</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-primary transition-colors" href="contact.html">CONTACT</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-on-background" data-icon="menu">menu</span>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="min-h-[819px] flex flex-col justify-center items-center text-center px-margin-desktop py-stack-lg border-b border-on-background">
+<h1 class="font-display text-display uppercase mb-stack-md leading-tight max-w-[1200px]">
+                Shaping Visual <br class="hidden md:block"/> Identities
+            </h1>
+<p class="font-body-lg text-body-lg max-w-2xl text-secondary mb-stack-lg">
+                An architectural approach to design, focusing on structural purity, functional elegance, and the silence of minimalist aesthetics.
+            </p>
+<div class="flex gap-gutter">
+<button class="bg-on-background text-background px-stack-md py-stack-sm font-label-caps text-label-caps hover:bg-background hover:text-on-background border border-on-background transition-all duration-300">
+                    VIEW PROJECTS
+                </button>
+</div>
+</section>
+<!-- Client Logos Infinite Scroll -->
+<section class="py-stack-md border-b border-on-background overflow-hidden bg-surface">
+<div class="animate-infinite-scroll flex items-center gap-32 px-margin-desktop">
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">VELOCITY_</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">NOVA_CORP</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">ELEMENTA</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">AXIS_DESIGN</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">ZENITH_SYS</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">MODERN_ERA</span>
+<!-- Duplicate for seamless scroll -->
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">VELOCITY_</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">NOVA_CORP</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">ELEMENTA</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">AXIS_DESIGN</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">ZENITH_SYS</span>
+<span class="font-headline-md font-extrabold opacity-30 grayscale whitespace-nowrap">MODERN_ERA</span>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop py-stack-lg max-w-container-max mx-auto items-start">
+<div class="md:col-span-4">
+<h2 class="font-label-caps text-label-caps border-l-2 border-on-background pl-4">PHILOSOPHY</h2>
+</div>
+<div class="md:col-span-8">
+<p class="font-headline-lg text-headline-lg-mobile md:text-headline-lg leading-tight">
+                    We believe in the power of <span class="italic">intentional restraint</span>. Our work removes the noise to reveal the soul of the brand, creating timeless digital and physical experiences that command attention through clarity.
+                </p>
+<p class="mt-stack-md font-body-lg text-body-lg text-secondary max-w-xl">
+                    Founded in 2024, STUDIO_ARC operates at the intersection of architecture and graphic design. We treat every project as a structural challenge, building visual systems that are as enduring as steel.
+                </p>
+</div>
+</section>
+<!-- What We Do (Services Bento Grid) -->
+<section class="px-margin-desktop py-stack-lg bg-surface border-t border-on-background">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg">WHAT WE DO</h2>
+<span class="font-label-caps text-label-caps text-secondary hidden md:block">01 — SERVICES</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 border-t border-l border-on-background">
+<!-- Service 1 -->
+<div class="p-stack-lg border-r border-b border-on-background hover:bg-on-background hover:text-background transition-all duration-500 group relative overflow-hidden">
+<span class="font-label-caps text-label-caps mb-8 block">01</span>
+<h3 class="font-headline-md text-headline-md mb-4">BRANDING</h3>
+<p class="font-body-md text-body-md opacity-70 mb-stack-md">Core identity development, logos, and comprehensive brand guidelines built for longevity.</p>
+<div class="flex items-center gap-2 font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity">
+                            EXPLORE <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="p-stack-lg border-r border-b border-on-background hover:bg-on-background hover:text-background transition-all duration-500 group relative overflow-hidden">
+<span class="font-label-caps text-label-caps mb-8 block">02</span>
+<h3 class="font-headline-md text-headline-md mb-4">DIGITAL DESIGN</h3>
+<p class="font-body-md text-body-md opacity-70 mb-stack-md">High-end UI/UX design for web and mobile applications with a focus on seamless interaction.</p>
+<div class="flex items-center gap-2 font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity">
+                            EXPLORE <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="p-stack-lg border-r border-b border-on-background hover:bg-on-background hover:text-background transition-all duration-500 group relative overflow-hidden">
+<span class="font-label-caps text-label-caps mb-8 block">03</span>
+<h3 class="font-headline-md text-headline-md mb-4">STRATEGY</h3>
+<p class="font-body-md text-body-md opacity-70 mb-stack-md">Positioning, messaging, and market analysis to ensure your brand cuts through the noise.</p>
+<div class="flex items-center gap-2 font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity">
+                            EXPLORE <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Selected Work (Visual Showcase) -->
+<section class="py-stack-lg border-t border-on-background">
+<div class="px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden border border-on-background relative">
+<img alt="Branding Project" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A minimalist architectural structure with sharp concrete edges and dramatic shadows under high-contrast sunlight. The scene is presented in a monochromatic black and white aesthetic, emphasizing form and texture. A subtle red geometric shape is placed asymmetrically to create a focal point against the stark white sky. The mood is sophisticated, silent, and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjbM9q55Nrz4zIchRCy0-lwtVu0PqKUuf1chniS3oBVgdxT1LV-ItCWmT2OvaApb7SX29n9g5Of_XvtQzylOQWMBdj1sLQUIuSGOd8rp5jVGXjNXIu0oIxAsowkn_VZNbtDqyi27UYJxk1pXa7OJs-DR5pOCRfUraATz5_xhyR7P5E0HTPG_ESs93234Ov_jy-owr5aBX5SYBVXG3kG-Chnff54dmQCZh7p81atiX4I4lFb00vk6d9edhb7LOW1EzGmCU5u8_J0_MR"/>
+</div>
+<div class="mt-stack-sm flex justify-between items-start">
+<div>
+<h4 class="font-headline-md text-headline-md">MONOLITH ARCH</h4>
+<p class="font-label-caps text-label-caps text-secondary">VISUAL IDENTITY / 2024</p>
+</div>
+<span class="material-symbols-outlined">north_east</span>
+</div>
+</div>
+<div class="group cursor-pointer md:mt-stack-lg">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden border border-on-background relative">
+<img alt="Digital Design Project" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A close-up shot of a modern digital interface displayed on a high-resolution screen in a dark studio. The UI features oversized typography and thin linear borders, adhering to a strict grid system. Soft light reflections bounce off the glass surface, while the color palette remains purely black and white with deep contrast. The atmosphere is professional, tech-forward, and meticulously designed." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3y65FNJgcQT-hEBiYMjRIayelzngP3x1HBKV1xc4mEQulnLnqN3S9mgkGkFZFeg7N0dOtK4UJ0cL0ACX_CQ-Obxa3qZWIeJKpoNiI82wLEbwVj7VXKxoXj0v5h6H4U0227t_c2XReua-gnlvMFWPB0_CgdefT7A6m2f3VRt_nU8OggTJHDlBOZnKImsAzuqxMzUejy7qaioWqd1HQjcE9apHCGMyHJjxf8drmvgGkSy-84yQEr7Az9qrFpc0I4tNj41SmCP0tRSJI"/>
+</div>
+<div class="mt-stack-sm flex justify-between items-start">
+<div>
+<h4 class="font-headline-md text-headline-md">NOVA INTERFACE</h4>
+<p class="font-label-caps text-label-caps text-secondary">DIGITAL PRODUCT / 2023</p>
+</div>
+<span class="material-symbols-outlined">north_east</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-lg bg-on-background text-background text-center px-margin-desktop overflow-hidden">
+<div class="max-w-4xl mx-auto py-stack-lg">
+<h2 class="font-display text-display uppercase leading-none mb-stack-md">Start a <br/> Conversation</h2>
+<p class="font-body-lg text-body-lg mb-stack-lg opacity-80">We are currently accepting new projects for Q4 2024 and beyond.</p>
+<a class="inline-block border border-background px-stack-lg py-stack-sm font-label-caps text-label-caps hover:bg-background hover:text-on-background transition-all duration-300" href="mailto:hello@studioarc.com">
+                    CONTACT@STUDIO_ARC.COM
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-surface dark:bg-background border-t border-on-background dark:border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-3 items-start max-w-container-max mx-auto px-margin-desktop gap-gutter">
+<!-- Brand Column -->
+<div class="flex flex-col gap-unit">
+<span class="font-headline-md text-headline-md font-bold text-on-background dark:text-on-primary-fixed">STUDIO_ARC</span>
+<p class="font-label-caps text-label-caps text-secondary">© 2024 STUDIO_ARC. ALL RIGHTS RESERVED.</p>
+</div>
+<!-- Links Column -->
+<div class="flex flex-col gap-stack-sm">
+<h4 class="font-label-caps text-label-caps text-on-background">FOLLOW</h4>
+<div class="flex flex-col gap-2">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline decoration-2 underline-offset-4 transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline decoration-2 underline-offset-4 transition-colors" href="#">LINKEDIN</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline decoration-2 underline-offset-4 transition-colors" href="#">TWITTER</a>
+</div>
+</div>
+<!-- Address Column -->
+<div class="flex flex-col gap-stack-sm">
+<h4 class="font-label-caps text-label-caps text-on-background">LOCATION</h4>
+<p class="font-body-md text-body-md text-secondary">
+                    124 BEACON STREET<br/>
+                    LONDON, UK E1 6QL
+                </p>
+<div class="flex gap-4 mt-2">
+<span class="material-symbols-outlined text-secondary hover:text-on-background cursor-pointer">arrow_outward</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth reveal interaction for services
+        document.querySelectorAll('.group').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                // Micro-interaction logic can go here if needed for specific animations
+            });
+        });
+
+        // Sticky Navbar reveal/hide logic
+        let lastScrollTop = 0;
+        const navbar = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            if (scrollTop > lastScrollTop && scrollTop > 100) {
+                navbar.style.top = '-80px';
+            } else {
+                navbar.style.top = '0';
+            }
+            lastScrollTop = scrollTop;
+        });
+    </script>
+</body></html>

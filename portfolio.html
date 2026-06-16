@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STUDIO_ARC | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-container": "#767676",
+                    "inverse-surface": "#2f3131",
+                    "outline": "#747878",
+                    "error": "#ba1a1a",
+                    "secondary": "#5e5e5e",
+                    "on-secondary-fixed-variant": "#474747",
+                    "surface": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "background": "#f9f9f9",
+                    "secondary-fixed": "#e2e2e2",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#ffffff",
+                    "secondary-container": "#e2e2e2",
+                    "surface-container-low": "#f3f3f3",
+                    "on-surface-variant": "#444748",
+                    "on-tertiary-fixed-variant": "#464747",
+                    "tertiary": "#5e5e5e",
+                    "surface-dim": "#dadada",
+                    "on-secondary-container": "#646464",
+                    "surface-container": "#eeeeee",
+                    "primary-fixed": "#e2e2e2",
+                    "secondary-fixed-dim": "#c6c6c6",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-primary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#e3e2e2",
+                    "on-secondary-fixed": "#1b1b1b",
+                    "on-primary-container": "#747676",
+                    "inverse-on-surface": "#f1f1f1",
+                    "outline-variant": "#c4c7c8",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-variant": "#e2e2e2",
+                    "inverse-primary": "#c6c6c7",
+                    "on-primary-fixed": "#1a1c1c",
+                    "on-primary": "#ffffff",
+                    "primary": "#5d5f5f",
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c7c6c6",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "surface-tint": "#5d5f5f",
+                    "surface-container-high": "#e8e8e8",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "32px",
+                    "gutter": "32px",
+                    "stack-lg": "80px",
+                    "unit": "8px",
+                    "container-max": "1440px",
+                    "margin-mobile": "24px",
+                    "margin-desktop": "64px",
+                    "stack-sm": "16px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "display": ["Inter"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+        .portfolio-item:hover .project-image {
+            transform: scale(1.02);
+        }
+        .category-tab.active {
+            border-bottom: 2px solid #1a1c1c;
+        }
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- TopNavBar -->
+<nav class="w-full h-20 bg-surface border-b border-on-background flex justify-between items-center max-w-container-max mx-auto px-margin-desktop">
+<div class="font-headline-md text-headline-md font-bold text-on-background">STUDIO_ARC</div>
+<div class="hidden md:flex gap-gutter">
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-primary transition-colors" href="index.html">HOME</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="portfolio.html">PORTFOLIO</a>
+<a class="font-label-caps text-label-caps text-secondary dark:text-secondary-fixed hover:text-primary transition-colors" href="contact.html">CONTACT</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-on-background" data-icon="menu">menu</span>
+</div>
+</nav>
+<main class="max-w-container-max mx-auto px-margin-desktop py-stack-lg">
+<!-- Header Section -->
+<header class="mb-stack-lg max-w-3xl">
+<h1 class="font-display text-display mb-stack-sm">Selected Works</h1>
+<p class="font-body-lg text-body-lg text-secondary">A collection of architectural branding and visual identities designed with precision and silence.</p>
+</header>
+<!-- Category Tabs -->
+<div class="flex gap-gutter border-b border-outline-variant mb-stack-lg" id="tabs-container">
+<button class="category-tab active font-label-caps text-label-caps py-4 tracking-widest text-on-background transition-all" id="tab-all" onclick="filterProjects('all')">ALL</button>
+<button class="category-tab font-label-caps text-label-caps py-4 tracking-widest text-secondary hover:text-on-background transition-all" id="tab-logo" onclick="filterProjects('logo')">LOGO</button>
+<button class="category-tab font-label-caps text-label-caps py-4 tracking-widest text-secondary hover:text-on-background transition-all" id="tab-branding" onclick="filterProjects('branding')">BRANDING</button>
+<button class="category-tab font-label-caps text-label-caps py-4 tracking-widest text-secondary hover:text-on-background transition-all" id="tab-packaging" onclick="filterProjects('packaging')">PACKAGING</button>
+</div>
+<!-- Portfolio Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter" id="portfolio-grid">
+<!-- Project 1: Logo -->
+<div class="portfolio-item group cursor-pointer" data-category="logo">
+<div class="relative overflow-hidden bg-surface-container mb-stack-sm aspect-[4/5] border border-outline-variant">
+<img alt="Project Image" class="project-image w-full h-full object-cover transition-transform duration-500 grayscale hover:grayscale-0" data-alt="A minimalist logo design for a modern architectural firm. The logo is displayed on a high-contrast black textured background with sharp white geometric lines forming a stylized 'A' and 'R'. The lighting is focused and dramatic, highlighting the texture of the cardstock. The aesthetic is clean, professional, and sophisticated, fitting a luxury brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDz39CgLBm45Mm7AxJJeAvyqlX8mRCproIExuIPhmf73H9UTyU-CcgmtbOWWFRsVPypQex8854o3i_mNJPhnI_tGeHcWDOqvKN2OIrLzbzdYSEOwP-ncRzm7HCGdKwCx0i0Zy4BmxM9E3WvMm4b682hGbL4thTFU1PEa4_1FHLEcPhNnE19zGKNnQUIbJgd7_lZ-ei9LrKNi93oGCzUFdTiMQK-HsRD3fDcSakS1_V0AlUV5x5XkcWzlcNgiraVHz8GCNlUG874Qrct"/>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary">LOGO DESIGN</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-background group-hover:underline decoration-2 underline-offset-4">MONOLITH ARC</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Identity for a brutalist architectural practice focusing on raw materials and structure.</p>
+</div>
+</div>
+<!-- Project 2: Branding -->
+<div class="portfolio-item group cursor-pointer" data-category="branding">
+<div class="relative overflow-hidden bg-surface-container mb-stack-sm aspect-[4/5] border border-outline-variant">
+<img alt="Project Image" class="project-image w-full h-full object-cover transition-transform duration-500 grayscale hover:grayscale-0" data-alt="Comprehensive visual branding for a high-end furniture showroom. The scene features various stationary items like business cards, letterheads, and notebooks neatly arranged on a light grey concrete surface. The typography is a bold sans-serif in deep black against crisp white paper. The overall mood is architectural, serene, and meticulously organized." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtQNpJ2rY-PUgZc8gCaG30sIuY-VH7kKKZDFH6Xrr4HntXx_vo8NOoiV4vJMJ6kKCXtZOYYdgk3Vxzk5u5sxD9RAJxHk0l9iTdXCh3IInhOEH-_0DOtbcCMrfYV_o2AeAk5Uz2C3LgyR00dUFy0YyISd1apFa7hBoWiTszxN7XWtNSLTwqxLlTSvC-tqe5e8v28sqeCXK_6rAQ6sQ_IOLNvIUpAmkmoRZYp3fAUd02QxYE2Fsf4L8LbHyuH5LmPSbXDXaIQh4vTah0"/>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary">BRANDING</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-background group-hover:underline decoration-2 underline-offset-4">ESSENCE INTERIORS</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Complete visual system for a premium interior design studio in Stockholm.</p>
+</div>
+</div>
+<!-- Project 3: Packaging -->
+<div class="portfolio-item group cursor-pointer" data-category="packaging">
+<div class="relative overflow-hidden bg-surface-container mb-stack-sm aspect-[4/5] border border-outline-variant">
+<img alt="Project Image" class="project-image w-full h-full object-cover transition-transform duration-500 grayscale hover:grayscale-0" data-alt="Minimalist skincare packaging design. Three matte white glass bottles of different sizes are arranged on a dark marble slab. The labels feature simple, tiny black typography and large negative spaces. The lighting is soft and directional, creating subtle shadows that define the cylindrical shapes. The aesthetic is clinical yet luxurious and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA5zc3RKdIu4XFLOlj2ODlYUUO13xgWrbG5FFgSQIpO3yuo7lHuG45k7ZaGnax_lTMRgDs09qtwxaEUs-4KMCDvthAz-zDBOZ4JTOXKGy6AtV7WoiH9PkofF4OWsGIR4KImuZyf0LM8r2qflEOWOf_9302qJJwCwEv9mibvYCZH63ADheHGahEyMC_01bMdqf933XMSrGy4QNOvRS2ByrOuhjvxJfFjRb7KUx8SPSfmI8gKKScqRUFgcGu_4N5FRThhVVx2Xvuanw5"/>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary">PACKAGING</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-background group-hover:underline decoration-2 underline-offset-4">PURE LABS</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Sustainable skincare packaging utilizing recycled materials and minimal ink.</p>
+</div>
+</div>
+<!-- Project 4: Logo -->
+<div class="portfolio-item group cursor-pointer" data-category="logo">
+<div class="relative overflow-hidden bg-surface-container mb-stack-sm aspect-[4/5] border border-outline-variant">
+<img alt="Project Image" class="project-image w-full h-full object-cover transition-transform duration-500 grayscale hover:grayscale-0" data-alt="A bold, modern logo mark for a tech startup. The design is a circular abstract form rendered in a high-contrast black and white palette. It is presented as a large wall installation in a bright, white-walled office lobby with floor-to-ceiling windows. The composition is clean, centered, and radiates a sense of innovation and clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOINP9_hDjQMdI85lv4HNQS2c-QUBxjQQCAywD7hh8rsDDJNWfHVzOzSfZcty8gHWunspk27vOCoS7uZb-9s8pshJ0aMKypV2yifeTzTJi3Nb6W5N7-ybVEgDeQYnJaYR-_XLCne7oqTd3GcHCb9QxevHqVfZjKGrzX6UT4POCsXBq-UOjnrUCpPoQpqijRDLC-oCzZi5UI3VWPJCcq_VjRGgtPlYLhKbproMyURBeuwl4AATxPkfC9fsJk4yLuew_V6ipLv0EiUZ9"/>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary">LOGO DESIGN</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-background group-hover:underline decoration-2 underline-offset-4">NEURAL CORE</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Dynamic logo system for an AI research facility inspired by synaptic maps.</p>
+</div>
+</div>
+<!-- Project 5: Branding -->
+<div class="portfolio-item group cursor-pointer" data-category="branding">
+<div class="relative overflow-hidden bg-surface-container mb-stack-sm aspect-[4/5] border border-outline-variant">
+<img alt="Project Image" class="project-image w-full h-full object-cover transition-transform duration-500 grayscale hover:grayscale-0" data-alt="Professional corporate branding suite for a consulting group. The image shows a digital tablet and several high-quality printed brochures with a unified grid-based design. The color palette is strictly monochrome with deep greys and sharp blacks. The environment is a clean, glass-enclosed meeting room with soft morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3Xtj_Lxm3VOozqRhjv_Qz66zzp7hVds13WDfSyGo6iiuqJZCLFubZnc9vXgskSiG6C0HcLp5tdXz7aOXPx-hHZaN0VlAaB0p9Ko4PEC18bPIr4PLVWg9suQZMQo-vlrmAhVkEKZSWMUEOQQiKq5krjyyEVjpRBIwODLdlfenzZl4hgfl_lTrBLW_g65oWCY2-7Cbr5yV-80ydnt-cSJvOq1Ym-UaPtKa3igSmtInOSQILyHJQPxCQwmX8PDrYnIeeEFBPY8h8d9R7"/>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary">BRANDING</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-background group-hover:underline decoration-2 underline-offset-4">VANTAGE GROUP</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Rebranding of a global strategy firm emphasizing transparency and structure.</p>
+</div>
+</div>
+<!-- Project 6: Packaging -->
+<div class="portfolio-item group cursor-pointer" data-category="packaging">
+<div class="relative overflow-hidden bg-surface-container mb-stack-sm aspect-[4/5] border border-outline-variant">
+<img alt="Project Image" class="project-image w-full h-full object-cover transition-transform duration-500 grayscale hover:grayscale-0" data-alt="Avant-garde packaging for a limited edition vinyl record. The sleeve is made of a heavy, matte black card with blind-embossed typography that is only visible when it catches the light. The inner sleeve is a contrasting high-gloss white. The scene is shot in a minimalist studio with hard, high-contrast shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALAFsRt7bol82sK8Ae4v9XNV9yzElqL6jDER-ecJz3BjHWDURdTshsWrhAnRdgqoCBy8UeVB2IuD0nDfIS-wcyP0QujGcR7qLh3QRBzYMWsDLEJA4KVVrrD69x7s0i8-78DclWQVi-OUZtbrvR5e3HdbTFa9apCsVG7r35F2GirDqggCbWAYIvR7zrzm04TWa7Yu855vWaWgnXcLhNMk0mctYzu_bX0RzFEExtKLSV7FWFsSwVqr9joqd5Y9eGOtvvsEYn_LF_EPzq"/>
+</div>
+<div class="flex flex-col gap-unit">
+<span class="font-label-caps text-label-caps text-secondary">PACKAGING</span>
+<h3 class="font-headline-md text-headline-md font-bold text-on-background group-hover:underline decoration-2 underline-offset-4">SONIC VOID</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-2">Physical medium packaging for an experimental electronic music label.</p>
+</div>
+</div>
+</div>
+<!-- Pagination or Load More -->
+<div class="mt-stack-lg pt-stack-md border-t border-outline-variant flex justify-between items-center">
+<span class="font-label-caps text-label-caps text-secondary">SHOWING 1-6 OF 24 PROJECTS</span>
+<button class="bg-on-background text-primary-container px-8 py-4 font-label-caps text-label-caps hover:bg-secondary transition-all active:scale-95">LOAD MORE</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg bg-surface dark:bg-background border-t border-on-background dark:border-outline-variant">
+<div class="grid grid-cols-1 md:grid-cols-3 items-start max-w-container-max mx-auto px-margin-desktop gap-gutter">
+<!-- Brand Column -->
+<div class="flex flex-col gap-unit">
+<span class="font-headline-md text-headline-md font-bold text-on-background dark:text-on-primary-fixed">STUDIO_ARC</span>
+<p class="font-label-caps text-label-caps text-secondary">© 2024 STUDIO_ARC. ALL RIGHTS RESERVED.</p>
+</div>
+<!-- Links Column -->
+<div class="flex flex-col gap-stack-sm">
+<h4 class="font-label-caps text-label-caps text-on-background">FOLLOW</h4>
+<div class="flex flex-col gap-2">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline decoration-2 underline-offset-4 transition-colors" href="#">INSTAGRAM</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline decoration-2 underline-offset-4 transition-colors" href="#">LINKEDIN</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary hover:underline decoration-2 underline-offset-4 transition-colors" href="#">TWITTER</a>
+</div>
+</div>
+<!-- Address Column -->
+<div class="flex flex-col gap-stack-sm">
+<h4 class="font-label-caps text-label-caps text-on-background">LOCATION</h4>
+<p class="font-body-md text-body-md text-secondary">
+                    124 BEACON STREET<br/>
+                    LONDON, UK E1 6QL
+                </p>
+<div class="flex gap-4 mt-2">
+<span class="material-symbols-outlined text-secondary hover:text-on-background cursor-pointer">arrow_outward</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        function filterProjects(category) {
+            const items = document.querySelectorAll('.portfolio-item');
+            const tabs = document.querySelectorAll('.category-tab');
+
+            // Update Tab Styling
+            tabs.forEach(tab => {
+                tab.classList.remove('active', 'text-on-background');
+                tab.classList.add('text-secondary');
+            });
+            document.getElementById('tab-' + category).classList.add('active', 'text-on-background');
+            document.getElementById('tab-' + category).classList.remove('text-secondary');
+
+            // Filter Grid
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                    // Trigger simple entrance animation
+                    item.style.opacity = '0';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transition = 'opacity 0.4s ease-out';
+                    }, 50);
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Project interaction effect
+        document.querySelectorAll('.portfolio-item').forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.querySelector('.project-image').style.filter = 'grayscale(0)';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.querySelector('.project-image').style.filter = 'grayscale(1)';
+            });
+        });
+    </script>
+</body></html>
